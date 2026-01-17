@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(powershell -ExecutionPolicy Bypass -Command \"& \\([Environment]::GetFolderPath\\(''ApplicationData''\\) + ''\\\\ClarionCOM\\\\scripts\\\\clarioncom-env.ps1''\\) home\")",
+      "Bash(powershell -ExecutionPolicy Bypass -File \"C:\\\\Users\\\\John Hickey\\\\AppData\\\\Roaming\\\\ClarionCOM\\\\scripts\\\\clarion-env.ps1\" read)",
+      "Skill(clarioncom-webview2-create)",
+      "Bash(powershell -ExecutionPolicy Bypass -Command \"& \\([Environment]::GetFolderPath\\(''ApplicationData''\\) + ''\\\\ClarionCOM\\\\scripts\\\\clarioncom-env.ps1''\\) templates\")",
+      "mcp__GUID-Generator__generate_guid",
+      "Bash(powershell -Command:*)",
+      "Bash(powershell -ExecutionPolicy Bypass -File \"C:\\\\Users\\\\John Hickey\\\\AppData\\\\Roaming\\\\ClarionCOM\\\\scripts\\\\increment-build-version.ps1\" read \"H:\\\\DevLaptop\\\\HTMLDocumentViewer\")",
+      "Bash(powershell -ExecutionPolicy Bypass -File \"C:\\\\Users\\\\John Hickey\\\\AppData\\\\Roaming\\\\ClarionCOM\\\\scripts\\\\increment-build-version.ps1\" init \"H:\\\\DevLaptop\\\\HTMLDocumentViewer\" 1 0)",
+      "Bash(powershell -ExecutionPolicy Bypass -File \"C:\\\\Users\\\\John Hickey\\\\AppData\\\\Roaming\\\\ClarionCOM\\\\scripts\\\\increment-build-version.ps1\" increment \"H:\\\\DevLaptop\\\\HTMLDocumentViewer\")",
+      "mcp__windows-build-runner__build_project",
+      "WebSearch",
+      "Bash(powershell -ExecutionPolicy Bypass -File \"C:\\\\Users\\\\John Hickey\\\\AppData\\\\Roaming\\\\ClarionCOM\\\\scripts\\\\clarioncom-env.ps1\" clarion)",
+      "Skill(clarioncom-marketplace-submit)",
+      "Bash(powershell -ExecutionPolicy Bypass -File \"$APPDATA/ClarionCOM/scripts/clarioncom-env.ps1\" gh-check)",
+      "Bash(powershell -ExecutionPolicy Bypass -File \"$APPDATA/ClarionCOM/scripts/clarioncom-env.ps1\" github-token)",
+      "Bash(powershell -ExecutionPolicy Bypass -File \"$APPDATA/ClarionCOM/scripts/clarioncom-env.ps1\" gh-user)",
+      "Bash(powershell -ExecutionPolicy Bypass -File \"$APPDATA/ClarionCOM/scripts/clarioncom-env.ps1\" gh-path)",
+      "Bash(git -C \"H:/DevLaptop/HTMLDocumentViewer\" status --porcelain)",
+      "Bash(powershell -ExecutionPolicy Bypass -Command \"& ''C:\\\\Program Files\\\\GitHub CLI\\\\gh.exe'' repo view peterparker57/HTMLDocumentViewer --json visibility 2>&1\")",
+      "Bash(powershell -ExecutionPolicy Bypass -Command \"& ''C:\\\\Program Files\\\\GitHub CLI\\\\gh.exe'' repo create peterparker57/HTMLDocumentViewer --public --description ''Rich HTML Document Viewer COM Control for Clarion with printing, zoom, navigation, and search capabilities''\")",
+      "Bash(git init:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git config:*)"
+    ]
+  }
+}
