@@ -1,4 +1,4 @@
-name: "DocumentViewerCOMControl"
+name: "DocumentViewerCOM"
 version: "1.0.1.0"
 description: "Rich HTML Document Viewer COM Control for Clarion with printing, zoom, navigation, and search capabilities. This WebView2-based control provides a full-featured document viewer with support for HTML content, local files, and URLs. Features include zoom controls, page navigation, text search with highlighting, and printing support."
 short_description: "Rich HTML Document Viewer COM Control for Clarion with printing, zoom, navigation, and search capabilities."
